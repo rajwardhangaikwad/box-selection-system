@@ -131,7 +131,7 @@ The final test run reported:
 ```text
 Found 14 test(s).
 
-Ran 14 tests in 0.061s
+Ran 14 tests in 0.198s
 
 OK
 ```
